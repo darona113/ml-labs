@@ -1,0 +1,9 @@
+algorithm,task,stage,profile,threshold,params,n_test,F1,AP,Precision,Recall,MAE,RMSE,R2
+knn,classification,baseline,base,0.500000000,"{""n_neighbors"": 5, ""weights"": ""uniform""}",2466,0.163021869,0.208196220,0.336065574,0.107611549,,,
+knn,classification,improved,behavior,0.250000000,"{""n_neighbors"": 25, ""weights"": ""distance""}",2466,0.342077650,0.299152067,0.284965035,0.427821522,,,
+knn,classification,custom,base,0.500000000,"{""n_neighbors"": 5, ""weights"": ""uniform""}",2466,0.163021869,0.208141832,0.336065574,0.107611549,,,
+knn,classification,custom_improved,behavior,0.250000000,"{""n_neighbors"": 25, ""weights"": ""distance""}",2466,0.342077650,0.299152067,0.284965035,0.427821522,,,
+knn,regression,baseline,base,,"{""n_neighbors"": 5, ""weights"": ""uniform""}",3947,,,,,68.526982518,113.883605278,-0.564847217
+knn,regression,improved,calendar+scale,,"{""n_neighbors"": 45, ""weights"": ""uniform""}",3947,,,,,59.572896433,97.918283934,-0.156850169
+knn,regression,custom,base,,"{""n_neighbors"": 5, ""weights"": ""uniform""}",3947,,,,,68.526982518,113.883605278,-0.564847217
+knn,regression,custom_improved,calendar+scale,,"{""n_neighbors"": 45, ""weights"": ""uniform""}",3947,,,,,59.572896433,97.918283934,-0.156850169

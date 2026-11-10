@@ -1,0 +1,9 @@
+algorithm,task,stage,profile,threshold,params,n_test,F1,AP,Precision,Recall,MAE,RMSE,R2
+linear,classification,baseline,base,0.500000000,"{""C"": 1.0, ""class_weight"": null}",2466,0.020618557,0.309068227,0.571428571,0.010498688,,,
+linear,classification,improved,onehot+behavior+scale,0.500000000,"{""C"": 0.1, ""class_weight"": ""balanced""}",2466,0.403057679,0.346573263,0.274102079,0.761154856,,,
+linear,classification,custom,base,0.500000000,"{""C"": 1.0, ""class_weight"": null}",2466,0.020618557,0.309068227,0.571428571,0.010498688,,,
+linear,classification,custom_improved,onehot+behavior+scale,0.500000000,"{""C"": 0.1, ""class_weight"": ""balanced""}",2466,0.403057679,0.346573263,0.274102079,0.761154856,,,
+linear,regression,baseline,base,,"{""alpha"": 0.0}",3947,,,,,51.963981960,86.746029782,0.092077579
+linear,regression,improved,calendar+thermal+scale,,"{""alpha"": 1000}",3947,,,,,47.118762398,84.811373223,0.132123923
+linear,regression,custom,base,,"{""alpha"": 0.0}",3947,,,,,51.963981960,86.746029782,0.092077579
+linear,regression,custom_improved,calendar+thermal+scale,,"{""alpha"": 1000}",3947,,,,,47.118762398,84.811373223,0.132123923

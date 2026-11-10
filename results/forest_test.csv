@@ -1,0 +1,9 @@
+algorithm,task,stage,profile,threshold,params,n_test,F1,AP,Precision,Recall,MAE,RMSE,R2
+forest,classification,baseline,base,0.500000000,"{""max_depth"": 8, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2, ""n_estimators"": 36}",2466,0.020671835,0.393868534,0.666666667,0.010498688,,,
+forest,classification,improved,base,0.250000000,"{""max_depth"": 12, ""max_features"": ""sqrt"", ""min_samples_leaf"": 4, ""n_estimators"": 36}",2466,0.439876670,0.391851366,0.361486486,0.561679790,,,
+forest,classification,custom,base,0.500000000,"{""max_depth"": 8, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2, ""n_estimators"": 36}",2466,0.045569620,0.399968948,0.642857143,0.023622047,,,
+forest,classification,custom_improved,base,0.250000000,"{""max_depth"": 12, ""max_features"": ""sqrt"", ""min_samples_leaf"": 4, ""n_estimators"": 36}",2466,0.423280423,0.391972647,0.354609929,0.524934383,,,
+forest,regression,baseline,base,,"{""max_depth"": 8, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2, ""n_estimators"": 36}",3947,,,,,132.881088553,152.334554127,-1.799924872
+forest,regression,improved,calendar+thermal,,"{""max_depth"": 5, ""max_features"": ""sqrt"", ""min_samples_leaf"": 12, ""n_estimators"": 36}",3947,,,,,79.704002483,102.093493440,-0.257609057
+forest,regression,custom,base,,"{""max_depth"": 8, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2, ""n_estimators"": 36}",3947,,,,,136.926306149,157.711556959,-2.001073040
+forest,regression,custom_improved,calendar+thermal,,"{""max_depth"": 5, ""max_features"": ""sqrt"", ""min_samples_leaf"": 12, ""n_estimators"": 36}",3947,,,,,78.266303731,100.027270374,-0.207219834
